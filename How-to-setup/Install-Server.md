@@ -12,5 +12,5 @@ First clone the git repo:
 
 `$ git clone https://github.com/Algosecure/Pollenisator.git && cd Pollenisator`
 
-`$ python3 -m pip install -r requirements.txt`
+`$ python3 -m pip install .`
 
