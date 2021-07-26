@@ -2,7 +2,7 @@
 **Pollenisator** 
 Short version : Pollenisator is a tool aiming to assist pentesters and auditor automating the use of some tools/scripts and keep track of them.
 
-  * Written in python 3
+  * API Written in python 3 with OpenAPI standard
   * Provides a modelisation of "pentest objects" : Scope, Hosts, Ports, Commands, Tools etc.
   * Tools/scripts are separated into 4 categories : wave, Network/domain, IP, Port
   * Objects are stored in a NoSQL DB (Mongo)
@@ -10,7 +10,7 @@ Short version : Pollenisator is a tool aiming to assist pentesters and auditor a
   * Objects can be created through parsers / manual input
   * Business logic can be implemented (auto vuln referencing, item triggers, etc.)
   * Many tools/scripts launch conditions are availiable to avoid overloading the target or the scanner.
-  * A GUI based on tcl/tk
+  * A GUI based on tcl/tk / (Web client incoming)
 
 
 ## Features ##
