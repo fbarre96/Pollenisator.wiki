@@ -1,6 +1,6 @@
 # Installation
 
 Clients are in a separate repository:
- https://github.com/fbarre96/PollenisatorGUI/
+ https://github.com/AlgoSecure/PollenisatorGUI/
 
-Please follow the wiki & instructions their.
+Please follow the instructions their.
