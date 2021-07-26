@@ -10,7 +10,6 @@
     * [Manual Mongo install](https://github.com/fbarre96/Pollenisator/wiki/Install-Mongo)
   * [Install Client](https://github.com/fbarre96/Pollenisator/wiki/Install-Client)
   * [Install Workers](https://github.com/fbarre96/Pollenisator/wiki/Install-Workers)
-    * [Manual Install Workers ](https://github.com/fbarre96/Pollenisator/wiki/Manual)
   * [Configuration](https://github.com/fbarre96/Pollenisator/wiki/Configuration)
 
 * **How to run**
