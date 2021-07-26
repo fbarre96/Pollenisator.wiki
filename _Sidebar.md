@@ -1,13 +1,12 @@
 [Home](https://github.com/fbarre96/Pollenisator/wiki/Home)
 * [Table of content](https://github.com/fbarre96/Pollenisator/wiki/_Sidebar)
 
-* **Quick start**
-  * [Quick start with docker install](https://github.com/fbarre96/Pollenisator/wiki/QuickStart)
 
 * **How to setup**
   * [Overview](https://github.com/fbarre96/Pollenisator/wiki/Overview)
   * Install Server
-    * [Docker API install](https://github.com/fbarre96/Pollenisator/wiki/Install-Server)
+    * [Docker quickstart](https://github.com/fbarre96/Pollenisator/wiki/Docker-Install-Server)
+    * [Manual API install](https://github.com/fbarre96/Pollenisator/wiki/Install-Server)
     * [Manual Mongo install](https://github.com/fbarre96/Pollenisator/wiki/Install-Mongo)
   * [Install Client](https://github.com/fbarre96/Pollenisator/wiki/Install-Client)
   * Install Workers
