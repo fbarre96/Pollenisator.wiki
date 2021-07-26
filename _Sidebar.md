@@ -14,8 +14,6 @@
 
 * **How to run**
   * [Start server](https://github.com/fbarre96/Pollenisator/wiki/Start-Server)
-  * [Start workers](https://github.com/fbarre96/Pollenisator/wiki/Start-Workers)
-  * [Start clients](https://github.com/fbarre96/Pollenisator/wiki/Start-Clients)
 
 * **How to use**
   * [Create a new database](https://github.com/fbarre96/Pollenisator/wiki/Create-Database)
