@@ -1,6 +1,6 @@
 If not cloned yet on each machine, clone it:
 
-`$ git clone https://github.com/Algosecure/Pollenisator.git`
+`$ git clone https://github.com/Algosecure/PollenisatorWorker.git`
 
 `$ cd Pollenisator`
 
