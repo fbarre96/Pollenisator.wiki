@@ -42,11 +42,12 @@ Open the MongoDB configuration file using sudo (sudo vi mongodb.conf).
 
 `$ sudo nano /etc/mongod.conf`
 
-In the #security section, we'll remove the hash in front of security to enable the stanza. Then we'll add the authorization setting. When we're done, the lines should look like the excerpt below:
+In the #security section, we'll remove the hash in front of security to enable the stanza. Then we'll add the authorization setting. Finally, as a good practice, disable javascript execution from mongo. When we're done, the lines should look like the excerpt below:
 
 ```
 security:
   authorization: "enabled"
+  javascriptEnabled: false
 ```
 
 Then exit and restart service:
